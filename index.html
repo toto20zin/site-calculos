@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercícios - Estruturas Condicionais</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card1">
+        <h1>  Estruturas Condicionais </h1>
+        
+        <div class="exercicios">
+            
+            <div class="card">
+                <h2>Exercício 1: Bônus Salarial</h2>
+                <div class="form-group">
+                    <label for="salario">Salário do Funcionário (R$):</label>
+                    <input type="number" id="salario" placeholder="preço" min="0" step="0.01">
+                </div>
+                <button onclick="calcularBonus()">Calcular</button>
+                <div class="result" id="result1">
+                    <div class="result-item">Valor do Bônus: <span class="value" id="bonus"></span></div>
+                    <div class="result-item">Salário Final: <span class="value" id="salarioFinal"></span></div>
+                </div>
+            </div>
+
+           
+            <div class="card">
+                <h2>Exercício 2: Frete Grátis</h2>
+                <div class="form-group">
+                    <label for="compra">Valor da Compra (R$):</label>
+                    <input type="number" id="compra" placeholder="valor da compra" min="0" step="0.01">
+                </div>
+                <button onclick="calcularFrete()">Calcular</button>
+                <div class="result" id="result2">
+                    <div class="result-item">Valor do Frete: <span class="value" id="frete"></span></div>
+                    <div class="result-item">Total da Compra: <span class="value" id="totalCompra"></span></div>
+                </div>
+            </div>
+
+           
+            <div class="card">
+                <h2>Exercício 3: Desconto em Combustível</h2>
+                <div class="form-group">
+                    <label for="abastecimento">Valor Total Abastecido (R$):</label>
+                    <input type="number" id="abastecimento" placeholder="valor abastecido" min="0" step="0.01">
+                </div>
+                <button onclick="calcularDescontoCombustivel()">Calcular</button>
+                <div class="result" id="result3">
+                    <div class="result-item">Valor do Desconto: <span class="value" id="desconto"></span></div>
+                    <div class="result-item">Valor Final a Pagar: <span class="value" id="valorFinalCombustivel"></span></div>
+                </div>
+            </div>
+
+           
+            <div class="card">
+                <h2>Exercício 4: Taxa de Serviço</h2>
+                <div class="form-group">
+                    <label for="conta">Valor da Conta (R$):</label>
+                    <input type="number" id="conta" placeholder="valor da conta" min="0" step="0.01">
+                </div>
+                <button onclick="calcularTaxaServico()">Calcular</button>
+                <div class="result" id="result4">
+                    <div class="result-item">Valor da Taxa: <span class="value" id="taxa"></span></div>
+                    <div class="result-item">Valor Total da Conta: <span class="value" id="totalConta"></span></div>
+                </div>
+            </div>
+
+            
+            <div class="card">
+                <h2>Exercício 5: Multa por Atraso</h2>
+                <div class="form-group">
+                    <label for="mensalidade">Valor da Mensalidade (R$):</label>
+                    <input type="number" id="mensalidade" placeholder="valor da mensalidade" min="0" step="0.01">
+                </div>
+                <div class="form-group">
+                    <label for="diasAtraso">Dias de Atraso:</label>
+                    <input type="number" id="diasAtraso" placeholder="valor do atraso" min="0" step="1">
+                </div>
+                <button onclick="calcularMulta()">Calcular</button>
+                <div class="result" id="result5">
+                    <div class="result-item">Valor da Multa: <span class="value" id="multa"></span></div>
+                    <div class="result-item">Valor Total a Pagar: <span class="value" id="totalAtraso"></span></div>
+                </div>
+            </div>
+
+            
+            <div class="card">
+                <h2>Exercício 6: Compra com Cashback</h2>
+                <div class="form-group">
+                    <label for="compraCompra">Valor da Compra (R$):</label>
+                    <input type="number" id="compraCompra" placeholder="valor da compra" min="0" step="0.01">
+                </div>
+                <button onclick="calcularCashback()">Calcular</button>
+                <div class="result" id="result6">
+                    <div class="result-item">Valor do Cashback: <span class="value" id="cashback"></span></div>
+                    <div class="result-item">Valor Líquido da Compra: <span class="value" id="valorLiquido"></span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
